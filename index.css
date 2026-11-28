@@ -1,0 +1,2586 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+/* variables */
+
+:root {
+    --htxtclr: rgb(0, 255, 213);
+    --aclr: rgb(0, 255, 213);
+    --ptxtclr: white;
+    --ttxtclr: white;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* overall container  */
+
+.overallContainer {
+    background-image: url(./star\ gif\ image.gif);
+    color: white;
+    /* scroll-behavior: smooth; */
+    overflow: clip;
+}
+
+/* home container  */
+
+.homeContainer {
+    min-height: 100vh;
+}
+
+/* portfolio text color  */
+
+.htxt {
+    color: var(--htxtclr);
+    font-weight: 700;
+}
+
+/* font size  */
+
+.htxt span {
+    font-size: 65px;
+}
+
+/* nav bar container  */
+
+.navBar {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 50px;
+    height: 60px;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 40px;
+    z-index: 1000;
+    background-color: black;
+    animation-name: nav;
+    animation-fill-mode: forwards;
+}
+
+@keyframes nav {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+/* anchor navbar container  */
+
+.subnavBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+/* text decoration for anchor tag  */
+
+.subnavBar a {
+    text-decoration: none;
+    color: var(--aclr);
+    font-size: 20px;
+    position: relative;
+}
+
+/* navbar effect  */
+
+.subnavBar a::before {
+    content: " ";
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 10%;
+    width: 0%;
+    background-color: aqua;
+    transition: all 1s;
+    z-index: -1;
+}
+
+.subnavBar a:hover::before {
+    width: 100%;
+}
+
+input,
+label {
+    display: none;
+}
+
+/* navbar tab view media query  */
+
+@media only screen and (min-width:700px) and (max-width:1110px) {
+
+    .htxt {
+        font-size: 18px;
+    }
+
+    .htxt span {
+        font-size: 40px;
+    }
+
+    .navBar {
+        width: 90%;
+        padding: 10px 20px;
+    }
+
+    .subnavBar {
+        gap: 15px;
+    }
+
+    .subnavBar a {
+        font-size: 18px;
+    }
+}
+
+/* navbar mobile view media query   */
+
+@media only screen and (min-width:300px) and (max-width:700px) {
+
+    .navBar {
+        top: 20px;
+        width: 100%;
+    }
+
+    .subnavBar {
+        position: fixed;
+        top: 58px;
+        left: 101%;
+        flex-direction: column;
+        background-color: black;
+        min-height: 350px;
+        width: 100%;
+        gap: 20px;
+        transition: all 1s;
+        z-index: 2;
+    }
+
+    label {
+        display: block;
+        font-size: 30px;
+    }
+
+    input:checked~.subnavBar {
+        left: 0%;
+    }
+}
+
+/* description and image container  */
+
+.txtContainer {
+    padding: 156px 0px 0px 90px;
+    min-height: 550px;
+    width: 85%;
+    display: flex;
+}
+
+/* contect container  */
+
+.contentContainer {
+    height: 100%;
+    width: 60%;
+    padding-top: 120px;
+    padding-left: 60px;
+    animation-name: contentCont;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes contentCont {
+
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* role text alignment and spacing  */
+
+.contentContainer>h1 {
+    font-size: 70px;
+    font-weight: bolder;
+}
+
+/* role text color  */
+
+.contentContainer>h1 span {
+    color: var(--htxtclr)
+}
+
+/* description text spacing  */
+
+.contentContainer>p {
+    line-height: 30px;
+    color: rgb(182, 179, 179);
+    width: 600px;
+    padding-top: 10px;
+}
+
+/* image container  */
+
+.imageContainer {
+    height: 100%;
+    width: 40%;
+    animation-name: imageCont;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes imageCont {
+
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+/* image alignment  */
+
+.tclr>img {
+    height: 300px;
+    width: 300px;
+}
+
+/* first background color  */
+
+.fclr {
+    height: 465px;
+    width: 465px;
+    border-radius: 50%;
+    background-color: rgb(55, 55, 55);
+    position: relative;
+    right: -80px;
+    top: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* second background color  */
+
+.sclr {
+    height: 320px;
+    width: 320px;
+    border-radius: 50%;
+    background-color: rgb(88, 88, 88);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* third background color  */
+
+.tclr {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: rgb(67, 180, 180);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* medium laptop media query  */
+
+@media only screen and (min-width:850px) and (max-width:1250px) {
+
+    .txtContainer {
+        padding: 140px 0px 0px;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .fclr {
+        height: 350px;
+        width: 350px;
+        right: -55px;
+        top: 50px;
+    }
+
+    .sclr {
+        height: 250px;
+        width: 250px;
+    }
+
+    .tclr {
+        height: 150px;
+        width: 150px;
+    }
+
+    .tclr>img {
+        height: 250px;
+        width: 250px;
+    }
+
+    .contentContainer {
+        padding-left: 90px;
+    }
+
+    .contentContainer>h1 {
+        font-size: 35px;
+        width: 300px;
+    }
+
+    .contentContainer>p {
+        width: 430px;
+    }
+}
+
+/* media query for 850 px to 1000px  */
+
+@media only screen and (min-width:850px) and (max-width:1050px) {
+
+    .txtContainer {
+        padding: 140px 0px 0px;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .fclr {
+        height: 350px;
+        width: 350px;
+        right: 5%;
+        top: 50px;
+        transform: translateX(-5%);
+    }
+
+    .sclr {
+        height: 250px;
+        width: 250px;
+    }
+
+    .tclr {
+        height: 150px;
+        width: 150px;
+    }
+
+    .tclr>img {
+        height: 250px;
+        width: 250px;
+    }
+
+    .contentContainer {
+        padding-left: 0px;
+    }
+
+    .contentContainer>h1 {
+        font-size: 35px;
+        width: 300px;
+    }
+
+    .contentContainer>p {
+        width: 430px;
+    }
+}
+
+/* media query for tab view  */
+
+@media only screen and (min-width:700px) and (max-width:850px) {
+
+    .txtContainer {
+        padding: 140px 0px 0px;
+    }
+
+    .fclr {
+        height: 280px;
+        width: 280px;
+        right: -55px;
+        top: 50px;
+    }
+
+    .sclr {
+        height: 190px;
+        width: 190px;
+    }
+
+    .tclr {
+        height: 100px;
+        width: 100px;
+    }
+
+    .tclr>img {
+        height: 210px;
+        width: 210px;
+    }
+
+    .contentContainer>h1 {
+        font-size: 35px;
+    }
+
+    .contentContainer>p {
+        width: 318px;
+    }
+}
+
+
+/* media query for mobile view  */
+
+@media only screen and (min-width:300px) and (max-width:700px) {
+
+    .txtContainer {
+        padding: 40px 0px 0px;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .contentContainer {
+        padding: 70px 23px 0px;
+        width: 100%;
+    }
+
+    .fclr {
+        height: 230px;
+        width: 230px;
+        position: absolute;
+        top: -70px;
+        left: 120%;
+        transform: translateX(-50%);
+    }
+
+    .sclr {
+        height: 170px;
+        width: 170px;
+    }
+
+    .tclr {
+        height: 90px;
+        width: 90px;
+    }
+
+    .tclr>img {
+        height: 210px;
+        width: 210px;
+    }
+
+    .contentContainer>h1 {
+        font-size: 30px;
+        text-align: center;
+        width: 270px;
+        margin: auto;
+    }
+
+    .htxt span {
+        font-size: 35px;
+    }
+
+
+    .contentContainer>p {
+        width: 100%;
+        font-size: 11px;
+        line-height: 20px;
+        position: relative;
+        top: 300px;
+    }
+}
+
+@media only screen and (min-width:300px) and (max-width:400px) {
+
+    .fclr {
+        top: -100px;
+    }
+
+}
+
+/* about container  */
+
+.aboutContainer {
+    min-height: 100vh;
+    padding: 120px 70px 70px;
+}
+
+/* about text alignment  */
+
+.aboutContainer>h1 {
+    color: var(--htxtclr);
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+/* image container  */
+
+.imageAbout {
+    position: relative;
+}
+
+/* image alignment and spacing  */
+
+.imageAbout>img {
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+    margin-left: 70px;
+    position: relative;
+    z-index: 2;
+}
+
+/* top background color  */
+
+.top::before {
+    content: "";
+    position: absolute;
+    top: -25px;
+    left: 40px;
+    height: 10px;
+    width: 150px;
+    background-color: rgb(2, 156, 156);
+}
+
+/* left background color  */
+
+.left::after {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: 40px;
+    height: 150px;
+    width: 10px;
+    background-color: rgb(2, 156, 156);
+}
+
+/* background color  */
+
+.background {
+    height: 300px;
+    width: 300px;
+    background-color: rgb(2, 156, 156);
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    /* z-index: -1; */
+}
+
+/* about container img and text  */
+
+.imgText {
+    display: flex;
+    gap: 40px;
+    padding: 40px 0px 0px 50px;
+}
+
+/* about section text container  */
+
+.txtAbout {
+    padding: 0px 70px 0px 150px;
+}
+
+.name {
+    position: relative;
+    width: 595px;
+}
+
+/* about section name text  */
+
+.name>h1 {
+    font-size: 80px;
+    color: black;
+    -webkit-text-stroke: 2px rgb(4, 159, 141);
+}
+
+/* role text alignment  */
+
+.name>h6 {
+    position: absolute;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* description text  */
+
+.txtAbout>p {
+    line-height: 30px;
+    color: rgb(203, 201, 201);
+    padding: 10px 0px;
+    font-size: 19px;
+    margin-bottom: 40px;
+}
+
+/* download button alignment  */
+
+.downloadBtn {
+    border: 2px solid darkgrey;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: darkgrey;
+    margin: 30px 0px;
+}
+
+/* button icon color  */
+
+.downloadBtn i {
+    color: rgb(4, 159, 141);
+}
+
+/* tab view media query */
+
+@media only screen and (min-width:850px) and (max-width:1250px) {
+
+    .aboutContainer {
+        padding: 120px 60px 70px;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .imgText {
+        gap: 0px;
+        padding: 30px 0px 0px;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .imageAbout>img {
+        margin: 0px;
+        height: 250px;
+        width: 250px;
+        left: 65px;
+    }
+
+    .background {
+        height: 250px;
+        width: 250px;
+        bottom: 0px;
+        right: -85px;
+    }
+
+    .txtAbout {
+        padding: 0px 0px 0px 140px;
+        width: 650px;
+    }
+
+    .name>h1 {
+        font-size: 65px;
+    }
+
+    .name>h6 {
+        top: 38px;
+        left: 40%;
+    }
+
+    .txtAbout>p {
+        line-height: 25px;
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .downloadBtn {
+        padding: 8px;
+    }
+}
+
+/* tab view media query  */
+
+@media only screen and (min-width:700px) and (max-width:850px) {
+
+    .aboutContainer {
+        padding: 120px 60px 70px;
+    }
+
+    .imgText {
+        gap: 0px;
+        padding: 50px 0px 0px;
+        flex-direction: column;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .imageAbout {
+        width: 300px;
+        margin: auto;
+
+    }
+
+    .imageAbout>img {
+        margin: 0px;
+        height: 250px;
+        width: 250px;
+        left: 65px;
+    }
+
+    .background {
+        height: 250px;
+        width: 250px;
+        bottom: -15px;
+        right: -30px;
+    }
+
+    .txtAbout {
+        padding: 0px 20px 0px 50px;
+        width: 100%;
+        margin: 60px auto 0px;
+    }
+
+    .name>h1 {
+        font-size: 65px;
+        text-align: center;
+    }
+
+    .name>h6 {
+        top: 38px;
+        left: 50%;
+    }
+
+    .txtAbout>p {
+        line-height: 25px;
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .downloadBtn {
+        padding: 8px;
+    }
+}
+
+/* mobile view media query  */
+
+@media only screen and (min-width:300px) and (max-width:700px) {
+
+    .aboutContainer {
+        padding: 20px;
+        min-height: 70vh;
+    }
+
+    .imgText {
+        gap: 0px;
+        padding: 0px;
+        flex-direction: column;
+    }
+
+    .imageAbout {
+        display: none;
+    }
+
+    .imageAbout>img {
+        margin: 0px;
+        height: 250px;
+        width: 250px;
+        left: 65px;
+    }
+
+    .background {
+        height: 250px;
+        width: 250px;
+        bottom: -15px;
+        right: -30px;
+    }
+
+    .txtAbout {
+        padding: 30px 0px 30px 20px;
+        width: 100%;
+        margin: 0px auto;
+    }
+
+    .name {
+        width: 100%;
+    }
+
+    .name>h1 {
+        font-size: 33px;
+        font-weight: 900;
+        text-align: center;
+        width: 100%;
+    }
+
+    .name>h6 {
+        top: 55px;
+        width: 170px;
+        font-size: 10px;
+    }
+
+    .txtAbout>p {
+        line-height: 25px;
+        font-size: 15px;
+        width: 100%;
+        padding: 35px 0px 0px;
+    }
+
+    .downloadBtn {
+        padding: 8px;
+        margin: 0px 0px 0px 45px;
+    }
+}
+
+/* animation query  */
+
+.imageAbout {
+    animation-name: photo;
+    animation-timing-function: linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    animation-fill-mode: both;
+}
+
+.txtAbout {
+    animation-name: text;
+    animation-timing-function: linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    animation-fill-mode: both;
+}
+
+
+@keyframes photo {
+
+    from {
+        transform: scale(0.3);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes text {
+
+    from {
+        transform: scale(0.3);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+/* skill container  */
+
+.skillContainer {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* skil text size increase  */
+
+.skillContainer>h1:first-child {
+    color: var(--htxtclr) !important;
+    font-size: 80px;
+    font-weight: 700;
+}
+
+/*first fline container  */
+
+.fline1 {
+    position: absolute;
+    height: 200px;
+    width: 300px;
+    top: 0px;
+    left: 35.5%;
+}
+
+/* second fline container  */
+
+.fline2 {
+    position: absolute;
+    height: 200px;
+    width: 300px;
+    top: 0px;
+    left: 43.5%;
+}
+
+/* third fline container  */
+
+.fline3 {
+    position: absolute;
+    height: 200px;
+    width: 300px;
+    top: 0px;
+    left: 35.5%;
+}
+
+/* fouth fline container  */
+
+.fline4 {
+    position: absolute;
+    height: 200px;
+    width: 300px;
+    top: 0px;
+    left: 41.5%;
+}
+
+/* fifth fline container  */
+
+.fline5 {
+    position: absolute;
+    height: 200px;
+    width: 300px;
+    top: 0px;
+    left: 37.5%;
+}
+
+/* six fline container  */
+
+.fline6 {
+    position: absolute;
+    height: 200px;
+    width: 300px;
+    top: 0px;
+    left: 41.5%;
+}
+
+
+/* line odd  */
+
+.lineOdd {
+    border: 2.2px solid gold;
+    width: 43.73px;
+    position: absolute;
+}
+
+/* line 1  */
+
+.line1 {
+    top: 1755.7px;
+    left: 44.1%;
+    transform: rotate(63.32deg) translateX(-50%);
+}
+
+/* line3 */
+
+.line3 {
+    top: 1737.7px;
+    left: 53.2%;
+    transform: rotate(118.13deg);
+}
+
+/* line5 */
+
+.line5 {
+    top: 1889px;
+    left: 43.9%;
+    transform: rotate(-47.19deg);
+}
+
+/* line7 */
+
+.line7 {
+    top: 1889px;
+    left: 54%;
+    transform: rotate(-132.81deg);
+}
+
+/* line9 */
+
+.line9 {
+    top: 1935px;
+    left: 46.7%;
+    transform: rotate(-72.67deg);
+}
+
+/* line11 */
+
+.line11 {
+    top: 1935px;
+    left: 46.7%;
+    transform: rotate(-108.87deg);
+}
+
+/* line even  */
+
+.lineEven {
+    border: 2.22px solid gold;
+    width: 304px;
+    position: absolute;
+}
+
+/* line 2 */
+
+.line2 {
+    top: 1674.34px;
+    left: -53.4%;
+    transform: rotate(-162.93deg);
+}
+
+/* line 4 */
+
+.line4 {
+    top: 1678.34px;
+    left: 61.6%;
+    transform: rotate(-15.63deg);
+}
+
+/* line6 */
+
+.line6 {
+    top: 1901.28px;
+    left: -54.5%;
+    transform: rotate(-179.06deg);
+}
+
+/* line8 */
+
+.line8 {
+    top: 1901.28px;
+    left: 65.3%;
+    transform: rotate(-0.94deg);
+}
+
+/* line10 */
+
+.line10 {
+    top: 2022.2px;
+    left: -43.9%;
+    transform: rotate(153.57deg);
+}
+
+/* line12 */
+
+.line12 {
+    top: 2019px;
+    left: 51.6%;
+    transform: rotate(24.88deg);
+}
+
+/* number circle border  */
+
+.circle {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 3px solid gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+}
+
+/* number one place  */
+
+.place1 {
+    top: 1603.34px;
+    left: -63.2%;
+}
+
+/* number two place  */
+
+.place2 {
+    top: 1610.34px;
+    left: 160.1%;
+}
+
+/* number three place  */
+
+.place3 {
+    top: 1880.28px;
+    left: -67.8%;
+}
+
+/* number four place  */
+
+.place4 {
+    top: 1880.28px;
+    left: 166%;
+}
+
+/* number five place  */
+
+.place5 {
+    top: 2078.2px;
+    left: -51.4%;
+}
+
+/* number six place  */
+
+.place6 {
+    top: 2073.6px;
+    left: 147.4%;
+}
+
+/* text container  */
+
+.textContainer {
+    width: 416px;
+    height: 94px;
+    text-align: center;
+    position: absolute;
+}
+
+/* first text container  */
+
+.first {
+    top: 1480px;
+    left: 7%;
+}
+
+/* second text container  */
+
+.second {
+    top: 1482px;
+    left: 66%;
+}
+
+/* third text container  */
+
+.third {
+    top: 1749px;
+    left: 7%;
+}
+
+/* fourth text container  */
+
+.forth {
+    top: 1745px;
+    left: 66%;
+}
+
+/* fifth text container  */
+
+.fifth {
+    top: 2130px;
+    left: 7%;
+}
+
+/* sixth text container  */
+
+.sixth {
+    top: 2130px;
+    left: 66%;
+}
+
+/* frame text container  */
+
+.textContainer {
+    animation-name: ftext;
+    animation-duration: 2s;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+/* frame text animation  */
+
+@keyframes ftext {
+
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+.circles {
+    display: none;
+}
+
+/* media query for 850 to 1250px  */
+
+@media only screen and (min-width:950px) and (max-width:1250px) {
+
+    .skillContainer {
+        min-height: 100vh;
+    }
+
+    .textContainer {
+        width: 260px;
+    }
+
+    .circles {
+        display: none;
+    }
+
+    .fline1 {
+        top: -216px;
+        left: 27.5%;
+    }
+
+    .fline2 {
+        top: -220px;
+        left: 41.5%;
+    }
+
+    .fline3 {
+        top: -220px;
+        left: 28.5%;
+    }
+
+    .fline4 {
+        top: -220px;
+        left: 39.5%;
+    }
+
+    .fline5 {
+        top: -241px;
+        left: 32.5%;
+    }
+
+    .fline6 {
+        top: -242px;
+        left: 37.5%;
+    }
+
+    .place1 {
+        top: 1636.34px;
+        left: -28.4%;
+    }
+
+    .place2 {
+        top: 1642.04px;
+        left: 123%;
+    }
+
+    .place3 {
+        left: -29.8%;
+    }
+
+    .place4 {
+        left: 128.7%;
+    }
+
+    .place5 {
+        top: 2082.2px;
+        left: -0.7%;
+    }
+
+    .place6 {
+        top: 2081.6px;
+        left: 95.3%;
+    }
+
+    .lineEven {
+        width: 190px;
+    }
+
+    .line2 {
+        top: 1689.34px;
+        left: -17%;
+    }
+
+    .line4 {
+        top: 1694.14px;
+        left: 62.1%;
+    }
+
+    .line6 {
+        top: 1902.18px;
+        left: -16.5%;
+    }
+
+    .line8 {
+        top: 1902.08px;
+        left: 66.2%;
+    }
+
+    .line10 {
+        top: 2026.2px;
+        left: 0.6%;
+        transform: rotate(-50.88deg);
+    }
+
+    .line12 {
+        top: 2025.6px;
+        left: 44.2%;
+        transform: rotate(50.88deg);
+    }
+
+    .first {
+        top: 1260px;
+    }
+
+    .second {
+        top: 1255px;
+    }
+
+    .third {
+        top: 1496.6px;
+    }
+
+    .forth {
+        top: 1515px;
+    }
+
+    .fifth {
+        top: 1712px;
+    }
+
+    .sixth {
+        top: 1708px;
+    }
+}
+
+/* media query for tab view  */
+
+@media only screen and (min-width:700px) and (max-width:950px) {
+
+    .skillContainer {
+        display: unset;
+        justify-content: unset;
+        align-items: unset;
+    }
+
+    .skillContainer>h1:first-child {
+        text-align: center;
+        font-size: 60px;
+    }
+
+    .framelines {
+        display: none;
+    }
+
+    .textContainer {
+        position: relative;
+        top: unset;
+        height: auto;
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+        animation-name: frtext;
+    }
+
+    @keyframes frtext {
+        from {
+            opacity: 0;
+            transform: scale(0.3);
+        }
+
+        to {
+            opacity: 1;
+        }
+
+    }
+
+    .circles {
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        border: 3px solid gold;
+        display: inline-block;
+        padding: 8px 3px 3px 15px;
+        font-size: 26px;
+        margin-left: 20px;
+        position: relative;
+        left: 23px;
+        top: 3px;
+        background-color: black;
+    }
+
+    .circlesSpace {
+        padding: 8px 3px 3px 18px;
+    }
+
+    .fline1,
+    .fline2,
+    .fline3,
+    .fline4,
+    .fline5,
+    .fline6 {
+        position: unset;
+        height: unset;
+        width: unset;
+    }
+
+    .textContainer>h1 {
+        text-align: left !important;
+    }
+
+    .textContainer>h1 span:last-child {
+        border-bottom: 3px solid gold;
+        padding-left: 20px;
+    }
+
+    .circle {
+        position: relative;
+        top: unset;
+        left: unset;
+        animation-name: num;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+    }
+
+    @keyframes num {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+    }
+
+    .txtSpace {
+        padding-left: 80px;
+    }
+
+    .sixth {
+        min-height: 130px;
+    }
+
+}
+
+/* media query for mobile view  */
+
+@media only screen and (min-width:300px) and (max-width:700px) {
+
+
+    .skillContainer {
+        display: unset;
+        justify-content: unset;
+        align-items: unset;
+    }
+
+    .skillContainer>h1:first-child {
+        text-align: center;
+        font-size: 60px;
+    }
+
+    .framelines {
+        display: none;
+    }
+
+    .textContainer {
+        position: relative;
+        top: unset;
+        height: auto;
+        width: 85%;
+        left: 50%;
+        transform: translateX(-50%);
+        animation-name: frtext;
+    }
+
+    .txtSpace {
+        padding-left: 42px;
+        text-align: left;
+    }
+
+    @keyframes frtext {
+        from {
+            opacity: 0;
+            transform: scale(0.3);
+        }
+
+        to {
+            opacity: 1;
+        }
+
+    }
+
+    .circles {
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        border: 3px solid gold;
+        display: inline-block;
+        padding: 3px 3px 3px 9px;
+        font-size: 26px;
+        margin-left: 20px;
+        position: relative;
+        left: 23px;
+        top: 3px;
+        background-color: black;
+    }
+
+    .circlesSpace {
+        padding: 3px 3px 3px 13px;
+    }
+
+    .fline1,
+    .fline2,
+    .fline3,
+    .fline4,
+    .fline5,
+    .fline6 {
+        position: unset;
+        height: unset;
+        width: unset;
+    }
+
+    .textContainer>h1 {
+        text-align: left !important;
+        position: relative;
+        left: -15%;
+        font-size: 20px;
+    }
+
+    .textContainer>h1 span:last-child {
+        border-bottom: 3px solid gold;
+        padding-left: 23px;
+    }
+
+    .circle {
+        position: relative;
+        top: unset;
+        left: unset;
+        animation-name: num;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+    }
+
+    @keyframes num {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+    }
+
+    .sixth {
+        min-height: 130px;
+    }
+}
+
+/* project container  */
+
+.projectContainer {
+    min-height: 100vh;
+}
+
+/* project head text  */
+
+.projectContainer>h1 {
+    color: var(--htxtclr);
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    padding-top: 120px !important;
+}
+
+/* left side project card image  */
+
+.projectCard {
+    display: flex;
+    padding-top: 20px;
+}
+
+/* project name logo or image container  */
+
+.projectLogo {
+    min-height: 300px;
+    width: 45%;
+    padding: 55px 150px 0px 0px;
+    display: flex;
+    justify-content: center;
+}
+
+/* all common container  */
+
+.Book {
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateX(-10deg) rotateY(27deg);
+    transition: all 1s;
+}
+
+/* book hover effect */
+
+.Book:hover {
+    transform: scale(1.1);
+}
+
+.Book:hover .boxFront {
+    overflow: hidden;
+}
+
+.Book:hover img {
+    top: -34px;
+    background-color: black;
+}
+
+
+/* all face common  */
+
+.face {
+    position: absolute;
+}
+
+.boxFront>img {
+    position: absolute;
+    top: -23px;
+    left: -61px;
+    height: 65%;
+    width: 250px;
+}
+
+/* project image boxfront */
+
+.boxFront {
+    height: 230px;
+    width: 190px;
+    background-image: linear-gradient(rgb(0, 255, 213) 50%, white);
+    transform: rotateX(0deg) translateZ(60px);
+    display: flex;
+    justify-content: center;
+    padding: 130px 0px 0px 20px;
+}
+
+/* project image boxback  */
+
+.boxBack {
+    height: 270px;
+    width: 220px;
+    transform: rotateX(-180deg)translateZ(65px);
+}
+
+/* project image boxtop  */
+
+.boxTop {
+    height: 120px;
+    width: 190px;
+    background-image: linear-gradient(90deg, rgb(0, 255, 213) 50%, white);
+    transform: rotateX(90deg) translateZ(60px);
+}
+
+/* project image boxbottom  */
+
+.boxBottom {
+    height: 130px;
+    width: 220px;
+    transform: rotateX(-90deg) translateZ(65px);
+}
+
+
+/*project image boxleft  */
+
+.boxLeft {
+    height: 230px;
+    width: 120px;
+    background-image: linear-gradient(rgb(0, 255, 213) 50%, white);
+    transform: rotateY(-90deg) translateZ(60px);
+}
+
+/* project image boxright  */
+
+.boxRight {
+    height: 270px;
+    width: 130px;
+    transform: rotateY(90deg) translateZ(65px);
+}
+
+/* project vertical text  */
+
+.boxLeft>span {
+    color: black;
+    font-size: 15px;
+    writing-mode: vertical-lr;
+    white-space: nowrap;
+    transform: rotate(180deg) translateX(-40px) translateY(-140px);
+}
+
+/* project name  */
+
+.boxFront>h3 {
+    font-size: 24px;
+    color: black;
+    font-weight: 400;
+}
+
+/* project description container  */
+
+.projectDescription {
+    height: 100%;
+    width: 50%;
+}
+
+/* project name text spacing  */
+
+.projectDescription>h1 {
+    font-size: 35px;
+}
+
+/* project description spacing and alignment  */
+
+.projectDescription>p {
+    width: 95% !important;
+    font-size: 18px;
+    line-height: 30px;
+    padding-bottom: 30px;
+}
+
+/* project link  */
+
+.projectDescription>a {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.projectDescription>a i {
+    padding-right: 28px;
+}
+
+.projectDescription>a:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+/* meadia query for 850px to 1250px  */
+
+@media only screen and (min-width:850px) and (max-width:1250px) {
+
+    .projectContainer>h1 {
+        font-size: 50px;
+    }
+
+    .projectDescription>h1 {
+        font-size: 30px;
+    }
+
+    .projectDescription>p {
+        width: 100% !important;
+        font-size: 16px;
+    }
+
+    .projectDescription>a {
+        padding: 7px;
+    }
+
+    .projectDescription>a i {
+        padding-right: 20px;
+    }
+}
+
+/* media query for tab view  */
+
+@media only screen and (min-width:600px) and (max-width:850px) {
+
+    .projectContainer>h1 {
+        font-size: 50px;
+    }
+
+    .projectCard {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .projectLogo {
+        width: 100%;
+    }
+
+    .projectDescription {
+        width: 90%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .projectDescription>h1 {
+        font-size: 30px;
+    }
+
+    .projectDescription>p {
+        width: 100% !important;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .projectDescription>a {
+        padding: 7px;
+    }
+
+    .projectDescription>a i {
+        padding-right: 20px;
+    }
+}
+
+/* media query for mobile view  */
+
+@media only screen and (min-width:300px) and (max-width:600px) {
+
+    .projectContainer>h1 {
+        font-size: 50px;
+    }
+
+    .projectCard {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .projectLogo {
+        width: 100%;
+    }
+
+    .projectDescription {
+        width: 90%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .projectDescription>h1 {
+        font-size: 30px;
+    }
+
+    .projectDescription>p {
+        width: 100% !important;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .projectDescription>a {
+        padding: 7px;
+    }
+
+    .projectDescription>a i {
+        padding-right: 20px;
+    }
+}
+
+/* animation container project image */
+
+.projectLogo {
+    animation-name: projImg;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes projImg {
+    from {
+        opacity: 0;
+        transform: scale(0.3) translateX(-75%);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* animation container project description  */
+
+.projectDescription {
+    animation-name: projdes;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes projdes {
+    from {
+        opacity: 0;
+        transform: scale(0.3) translateX(110%);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* education container  */
+
+.educationContainer {
+    min-height: 70vh;
+    position: relative;
+}
+
+/* education text  */
+
+.educationContainer>h1 {
+    color: var(--htxtclr);
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    padding-top: 120px !important;
+}
+
+/* all bar  overall container  */
+
+.allbarContainer {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* gap:30px; */
+    padding-top: 20px;
+}
+
+/* first two overall container  */
+
+.firstTwoOverall {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* second two overall container  */
+
+.secondTwoOverall {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* bar overall container  */
+
+.barOverall {
+    height: 100px;
+    width: 500px;
+    padding: 10px;
+}
+
+/* qualification text and percentange container  */
+
+.standabdPercentage {
+    padding: 5px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* bar alignment and spacing  */
+
+.bar {
+    height: 20px;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* bar percentage  */
+
+.barPercentage {
+    height: 100%;
+    width: 0%;
+    background-color: #009a9a;
+    border-radius: 10px;
+    animation-fill-mode: forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+.percent1 {
+    animation-name: percent1;
+}
+
+.percent2 {
+    animation-name: percent2;
+}
+
+.percent3 {
+    animation-name: percent3;
+}
+
+.percent4 {
+    animation-name: percent4;
+}
+
+/* first bar animation  */
+
+@keyframes percent1 {
+
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 70%;
+    }
+}
+
+/* second bar animation  */
+
+@keyframes percent2 {
+
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 85%;
+    }
+}
+
+/* third bar animation  */
+
+@keyframes percent3 {
+
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 68%;
+    }
+}
+
+/* forth bar animation  */
+
+@keyframes percent4 {
+
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 80%;
+    }
+}
+
+/* media query for 850px to 1250px  */
+
+@media only screen and (min-width:850px) and (max-width:1250px) {
+
+    .barOverall {
+        width: 350px;
+    }
+
+    .secondTwoOverall {
+        display: flex;
+        justify-content: center;
+    }
+
+    .bararea1 {
+        position: absolute;
+        left: 8%;
+    }
+
+    .bararea2 {
+        position: absolute;
+        top: 65%;
+        left: 55%;
+    }
+
+    .bararea3 {
+        position: absolute;
+        top: 46%;
+        left: 55%;
+    }
+
+    .bararea4 {
+        position: absolute;
+        top: 65%;
+        left: 8%;
+    }
+}
+
+/* media query for tab view  */
+
+@media only screen and (min-width:700px) and (max-width:850px) {
+
+    .educationContainer>h1 {
+        font-size: 50px;
+    }
+
+    .barOverall {
+        width: 90%;
+    }
+
+    .firstTwoOverall {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    .secondTwoOverall {
+        width: 100%;
+    }
+
+    .placing {
+        position: absolute;
+        top: 97%;
+    }
+}
+
+/* media query for mobile view  */
+
+@media only screen and (min-width:300px) and (max-width:700px) {
+
+    .educationContainer>h1 {
+        font-size: 40px;
+    }
+
+    .barOverall {
+        width: 90%;
+    }
+
+    .firstTwoOverall {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    .secondTwoOverall {
+        width: 100%;
+    }
+
+    .placing {
+        position: absolute;
+        top: 97%;
+    }
+}
+
+/* contact container  */
+
+.contactContainer {
+    min-height: 75vh;
+    padding: 0px 30px 40px 80px;
+}
+
+/* contact head text  */
+
+.contactContainer>h1 {
+    font-size: 50px;
+    font-weight: 700;
+    padding-top: 85px !important;
+}
+
+/* contact text color  */
+
+.contactContainer>h1 span {
+    color: var(--htxtclr);
+}
+
+/* contact overall container  */
+
+.contactallContainer {
+    display: flex;
+    padding: 50px 80px 0px 0px;
+    width: 100%;
+}
+
+/* contact first container  */
+
+.aboutcontContainer {
+    width: 450px;
+    line-height: 30px;
+    margin-right: 100px;
+    animation-name: contanimat;
+    animation-fill-mode: forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+/* contact container animation  */
+
+@keyframes contanimat {
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* about text in first container  */
+
+.aboutcontContainer>h1 {
+    font-weight: 700;
+    font-size: 35px;
+}
+
+/* icon overall container  */
+
+.iconContainer {
+    display: flex;
+    gap: 30px;
+    font-size: 25px;
+    padding-top: 20px;
+}
+
+/* icon color  */
+
+.iconContainer>i {
+    color: aqua;
+}
+
+/* footer navigation  */
+
+.footerNav {
+    width: 150px;
+    animation-name: contanimat;
+    animation-fill-mode: forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    margin: 0px 0px 0px 60px;
+}
+
+/* navigation text color  */
+
+.footerNav>h5 {
+    color: aqua;
+    padding-bottom: 10px;
+}
+
+/* footer anchor alignment and spacing  */
+
+.footeranchor {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* a text color  */
+
+.footeranchor>a {
+    color: white;
+    text-decoration: none;
+    width: 50px;
+}
+
+.footeranchor>a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* footer contact  */
+
+.footerContactContainer {
+    padding-left: 20px;
+    width: 400px;
+    position: relative;
+    animation-name: contanimat;
+    animation-fill-mode: forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    margin: 0px 0px 0px 80px;
+}
+
+/* contact text color  */
+
+.footerContactContainer>h5 {
+    color: aqua;
+    padding-bottom: 10px;
+}
+
+/* gmail color and spacing  */
+
+.overallpContainer>a {
+    color: white;
+    text-decoration: none;
+}
+
+/* gamil hover effect  */
+
+.overallpContainer>a:hover {
+    color: rgb(77, 121, 209);
+    text-decoration: underline;
+    padding-bottom: 10px;
+}
+
+/* up arrow size and color  */
+
+.footerContactContainer>a {
+    position: absolute;
+    left: 105%;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* blue and green image not visible in all screen  */
+
+.footerContactContainer>img:first-child,
+.footerContactContainer>img:nth-child(2) {
+    display: none;
+}
+
+/* image for linkedin and github  */
+
+.footeranchor>a span {
+    display: none;
+}
+
+/* image for phone , location and gmail  */
+
+.overallpContainer>a span,
+p span {
+    display: none;
+}
+
+/* address line span */
+
+.overallpContainer p:nth-child(3) span {
+    display: block;
+}
+
+/* https link not visible  */
+
+.footeranchor> :nth-child(5),
+.footeranchor> :nth-child(7) {
+    display: none;
+}
+
+/* media query for 850px to 1250px  */
+
+@media only screen and (min-width:850px) and (max-width:1250px) {
+
+    .contactContainer {
+        padding: 0px 30px 40px 85px;
+    }
+
+    .contactallContainer {
+        padding: 50px 30px 0px 0px;
+    }
+
+    .aboutcontContainer {
+        width: 350px;
+        margin-right: 50px;
+    }
+
+    .footerContactContainer {
+        margin-left: 5px;
+        width: 400px;
+    }
+
+    .footerNav {
+        margin: 0px;
+    }
+
+    .footerContactContainer>a {
+        left: 85%;
+    }
+}
+
+/* media query for tab view  */
+
+@media only screen and (min-width:700px) and (max-width:850px) {
+
+
+    .contactContainer {
+        padding: 0px 30px 40px 85px;
+    }
+
+    .contactContainer>h1 {
+        padding-top: 100px !important;
+    }
+
+    .contactallContainer {
+        padding: 50px 30px 0px 0px;
+        flex-wrap: wrap;
+    }
+
+    .aboutcontContainer {
+        width: 350px;
+        margin-right: 50px;
+    }
+
+    .footerContactContainer {
+        width: 400px;
+        margin-top: 30px;
+        margin-left: 0px;
+        padding-left: 0px;
+    }
+
+    .footerContactContainer>a {
+        left: 110%;
+        top: 40%;
+    }
+
+    .footerNav {
+        margin: 0px;
+    }
+
+}
+
+/* media query for mobile view  */
+
+@media only screen and (min-width:300px) and (max-width:700px) {
+
+    .contactContainer {
+        min-height: 90vh;
+        padding: 10px 40px;
+        position: relative;
+    }
+
+    .contactallContainer {
+        padding: 180px 0px 0px 0px;
+    }
+
+    .contactContainer>h1,
+    .contactallContainer>.aboutcontContainer,
+    .footeranchor> :first-child,
+    .footeranchor> :nth-child(2),
+    .footeranchor> :nth-child(3),
+    .footerNav>h5,
+    .footerContactContainer>h5,
+    .overallpContainer p:nth-child(3)>span {
+        display: none;
+    }
+
+    .footerNav {
+        width: unset;
+        position: absolute;
+        z-index: 25;
+        top: 81%;
+        left: 8%;
+    }
+
+    .footeranchor>a,
+    .overallpContainer>a,
+    p {
+        font-size: 14px;
+    }
+
+    .footerContactContainer {
+        left: 8%;
+        padding-left: 0px;
+        position: absolute;
+        z-index: 20;
+    }
+
+    .footerContactContainer>a {
+        left: 55%;
+        top: 200%;
+    }
+
+    .footerContactContainer>img:first-child {
+        display: block;
+        position: absolute;
+        top: 0%;
+        z-index: -1;
+        height: 400px;
+        width: 410px;
+        left: -9%;
+    }
+
+    .footerContactContainer>img:nth-child(2) {
+        display: block;
+        position: absolute;
+        z-index: -2;
+        height: 420px;
+        width: 430px;
+        left: -15%;
+        top: -30%;
+    }
+
+    .overallpContainer {
+        position: relative;
+        top: 130px;
+    }
+
+    .overallpContainer>a span,
+    p span,
+    .footeranchor>a span {
+        display: unset;
+
+    }
+
+    .overallpContainer>a span img,
+    .footeranchor>a span img {
+        height: 30px;
+        width: 30px;
+        margin-right: 10px;
+    }
+
+    .overallpContainer>a span img {
+        height: 25px;
+    }
+
+    .overallpContainer>p span img {
+        height: 35px;
+        width: 25px;
+        margin-right: 15px;
+    }
+
+    .footeranchor>a {
+        width: 100px;
+    }
+
+    .footeranchor>a:nth-child(5),
+    .footeranchor>a:nth-child(7) {
+        display: unset;
+        font-size: 12px;
+        position: absolute;
+        top: 32%;
+        left: 44%;
+        color: blue;
+        text-decoration: underline;
+    }
+
+    .footeranchor>a:nth-child(7) {
+        top: 90%;
+    }
+
+    .aboutcontContainer,
+    .footerNav,
+    .footerContactContainer {
+        animation-name: unset;
+    }
+
+    .footerNav,
+    .footerContactContainer {
+        margin: 0px;
+    }
+
+}
+
+@media only screen and (min-width:400px) and (max-width:700px) {
+
+    .footerContactContainer>img:first-child {
+        width: 705px;
+        left: -14%;
+    }
+
+    .footerContactContainer>img:nth-child(2) {
+        width: 705px;
+        left: -14%;
+        top: -40%;
+    }
+
+    .footeranchor>a,
+    .overallpContainer>a,
+    p {
+        font-size: 18px;
+    }
+
+    .footeranchor>a {
+        width: 120px;
+    }
+
+    .footerContactContainer>a {
+        left: 75%;
+    }
+
+    .footeranchor>a:nth-child(5),
+    .footeranchor>a:nth-child(7) {
+        font-size: 14px;
+        left: 38%;
+    }
+}
