@@ -496,7 +496,7 @@ label {
 
     .contentContainer>p {
         width: 100%;
-        font-size: 11px;
+        font-size: 13px;
         line-height: 20px;
         position: relative;
         top: 300px;
@@ -832,7 +832,11 @@ label {
 
     .downloadBtn {
         padding: 8px;
-        margin: 0px 0px 0px 45px;
+        font-size: 14px;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        margin:10px 0px;
     }
 }
 
@@ -1608,22 +1612,6 @@ label {
     transition: all 1s;
 }
 
-/* book hover effect */
-
-.Book:hover {
-    transform: scale(1.1);
-}
-
-.Book:hover .boxFront {
-    overflow: hidden;
-}
-
-.Book:hover img {
-    top: -34px;
-    background-color: black;
-}
-
-
 /* all face common  */
 
 .face {
@@ -1633,9 +1621,9 @@ label {
 .boxFront>img {
     position: absolute;
     top: -23px;
-    left: -61px;
-    height: 65%;
-    width: 250px;
+    left: -62px;
+    height: 64%;
+    width: 253px;
 }
 
 /* project image boxfront */
@@ -2122,6 +2110,10 @@ label {
 
 @media only screen and (min-width:300px) and (max-width:700px) {
 
+    .homeContainer {
+        min-height: 85vh;
+    }
+
     .educationContainer>h1 {
         font-size: 40px;
     }
@@ -2142,7 +2134,7 @@ label {
 
     .placing {
         position: absolute;
-        top: 97%;
+        top: 91%;
     }
 }
 
@@ -2424,7 +2416,7 @@ p span {
 @media only screen and (min-width:300px) and (max-width:700px) {
 
     .contactContainer {
-        min-height: 90vh;
+        min-height: 75vh;
         padding: 10px 40px;
         position: relative;
     }
