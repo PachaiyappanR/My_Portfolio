@@ -2139,7 +2139,7 @@ label {
 
     .placing {
         position: absolute;
-        top: 91%;
+        top: 89%;
     }
 }
 
@@ -2463,8 +2463,11 @@ p span {
     }
 
     .footerContactContainer>a {
-        left: 55%;
+        left: 61%;
         top: 200%;
+        height: 40px;
+        width: 40px;
+        font-size: 20px;
     }
 
     .footerContactContainer>img:first-child {
@@ -2489,7 +2492,7 @@ p span {
 
     .overallpContainer {
         position: relative;
-        top: 130px;
+        top: 144px;
     }
 
     .overallpContainer>a span,
